@@ -131,3 +131,11 @@ rtes-project/
 - تعریف رابط‌های ورودی و خروجی
 - طراحی اولیه نمودار ماشین حالت متناهی
 - تعریف معماری اولیه نرم
+## ۹. کامپایل و اجرای شبیه‌سازی
+
+برای کامپایل پروژه به کامپایلر GCC نیاز است.
+
+دستور کامپایل:
+
+```bash
+gcc -std=c11 -Wall -Wextra -Werror main.c src/traffic_light.c src/sensors.c src/scheduler.c -o traffic_light_sim
